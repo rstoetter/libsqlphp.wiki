@@ -1,7 +1,7 @@
 Method GetIndexOf( )
 -----
 ```
- public   mixed rstoetter\libsqlphp\cAllDatabaseFields::GetIndexOf(string $tablename, string $fieldname)
+ public   integer rstoetter\libsqlphp\cAllDatabaseFields::GetIndexOf(string $tablename, string $fieldname)
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -17,6 +17,9 @@ Example:
 * $tablename **string** - &lt;p&gt;the name of the table&lt;/p&gt;
 * $fieldname **string** - &lt;p&gt;the name of the field&lt;/p&gt;
 
+
+#### Returns
+    integer -1 if the field $fieldname in $tablename was not find, else the index
 
 
 

@@ -1,7 +1,7 @@
 Method GetCount( )
 -----
 ```
- public   mixed rstoetter\libsqlphp\cAllDatabaseFields::GetCount()
+ public   integer rstoetter\libsqlphp\cAllDatabaseFields::GetCount()
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -14,6 +14,9 @@ Example:
 
 
 
+
+#### Returns
+    integer the number of cDatabaseField in the array
 
 
 

@@ -1,7 +1,7 @@
 Method GetTableCount( )
 -----
 ```
- public   mixed rstoetter\libsqlphp\cAllDatabaseFields::GetTableCount()
+ public   integer rstoetter\libsqlphp\cAllDatabaseFields::GetTableCount()
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -14,6 +14,9 @@ Example:
 
 
 
+
+#### Returns
+    integer the number of tables in the database
 
 
 

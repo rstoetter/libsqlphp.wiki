@@ -1,7 +1,7 @@
 Method CollectTablenames( )
 -----
 ```
- public   mixed rstoetter\libsqlphp\cAllDatabaseFields::CollectTablenames(array $aTables)
+ public   array rstoetter\libsqlphp\cAllDatabaseFields::CollectTablenames(array $aTables)
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -16,6 +16,9 @@ Example:
 #### Arguments
 * $aTables **array** - &lt;p&gt;the resulting array with the table names&lt;/p&gt;
 
+
+#### Returns
+    array an array with elements of cDatabaseField
 
 
 

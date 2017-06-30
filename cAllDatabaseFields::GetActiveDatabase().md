@@ -1,7 +1,7 @@
 Method GetActiveDatabase( )
 -----
 ```
- protected   mixed rstoetter\libsqlphp\cAllDatabaseFields::GetActiveDatabase()
+ protected   string rstoetter\libsqlphp\cAllDatabaseFields::GetActiveDatabase()
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -14,6 +14,9 @@ Example:
 
 
 
+
+#### Returns
+    string the name of the active database
 
 
 

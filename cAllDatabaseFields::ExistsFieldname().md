@@ -1,7 +1,7 @@
 Method ExistsFieldname( )
 -----
 ```
- public   mixed rstoetter\libsqlphp\cAllDatabaseFields::ExistsFieldname(string $tablename, string $fieldname)
+ public   boolean rstoetter\libsqlphp\cAllDatabaseFields::ExistsFieldname(string $tablename, string $fieldname)
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -17,6 +17,9 @@ Example:
 * $tablename **string** - &lt;p&gt;the name of the table&lt;/p&gt;
 * $fieldname **string** - &lt;p&gt;the name of the field&lt;/p&gt;
 
+
+#### Returns
+    boolean true, if the fieldname $fieldname exists in the database in teh table $tablename
 
 
 

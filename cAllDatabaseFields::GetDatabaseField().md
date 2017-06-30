@@ -1,7 +1,7 @@
 Method GetDatabaseField( )
 -----
 ```
- public   mixed rstoetter\libsqlphp\cAllDatabaseFields::GetDatabaseField(integer $index)
+ public   \rstoetter\libsqlphp\cDatabaseField rstoetter\libsqlphp\cAllDatabaseFields::GetDatabaseField(integer $index)
 ```
 * Namespace : rstoetter\libsqlphp
 * Class name: [cAllDatabaseFields](rstoetter-libsqlphp-cAllDatabaseFields)
@@ -16,6 +16,9 @@ Example:
 #### Arguments
 * $index **integer** - &lt;p&gt;the index of the database field, the position in the array&lt;/p&gt;
 
+
+#### Returns
+    \rstoetter\libsqlphp\cDatabaseField the searched database field
 
 
 
